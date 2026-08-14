@@ -1,0 +1,8 @@
+node_modules/
+reports/
+.api-logs/
+
+# Credenciais reais de ambientes remotos. Os arquivos .env.<ambiente> sao
+# versionados SEM segredos; os valores sensiveis entram no .local, que tem
+# precedencia sobre eles.
+env/*.local

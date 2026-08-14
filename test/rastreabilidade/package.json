@@ -1,0 +1,10 @@
+{
+  "name": "avaliacao-rastreabilidade",
+  "version": "1.0.0",
+  "description": "Auditoria de cobertura: cruza os casos de teste da wiki com os testes implementados",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "cobertura": "node verificar-cobertura.js"
+  }
+}

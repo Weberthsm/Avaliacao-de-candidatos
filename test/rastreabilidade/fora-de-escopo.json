@@ -1,0 +1,5 @@
+[
+  {
+    "_comentario": "Casos de teste de Camada API ou Ambas deliberadamente não automatizados. Toda entrada precisa de motivo, responsável e data — sem isso a exclusão vira esquecimento silencioso. Um caso listado aqui NÃO conta como coberto: aparece como FORA_DE_ESCOPO no relatório."
+  }
+]

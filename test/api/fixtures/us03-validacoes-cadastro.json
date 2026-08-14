@@ -1,0 +1,46 @@
+{
+  "_comentario": "Variações de POST /users que devem ser rejeitadas. Agrupadas por TC: cada entrada de 'campoObrigatorio' pertence ao TC03, e assim por diante. O laço fica DENTRO do it correspondente, para preservar o mapeamento de um TC para um teste.",
+
+  "campoObrigatorio": [
+    {
+      "descricao": "sem nome",
+      "remover": ["nome"],
+      "esperado": "Informe o nome"
+    },
+    {
+      "descricao": "sem e-mail",
+      "remover": ["email"],
+      "esperado": "Informe um e-mail válido"
+    },
+    {
+      "descricao": "sem senha",
+      "remover": ["senha"],
+      "esperado": "A senha deve ter ao menos 6 caracteres"
+    },
+    {
+      "descricao": "sem perfil",
+      "remover": ["perfil"],
+      "esperado": "Perfil inválido"
+    },
+    {
+      "descricao": "corpo vazio",
+      "remover": ["nome", "email", "senha", "perfil"],
+      "esperado": "Informe o nome"
+    }
+  ],
+
+  "emailInvalido": [
+    { "descricao": "sem arroba", "valor": "usuario.avaliacao.test" },
+    { "descricao": "sem domínio", "valor": "usuario@" },
+    { "descricao": "sem parte local", "valor": "@avaliacao.test" },
+    { "descricao": "com espaço", "valor": "usu ario@avaliacao.test" },
+    { "descricao": "texto solto", "valor": "nao-e-um-email" }
+  ],
+
+  "perfilInexistente": [
+    { "descricao": "papel desconhecido", "valor": "GERENTE" },
+    { "descricao": "em minúsculas", "valor": "avaliador" },
+    { "descricao": "vazio", "valor": "" },
+    { "descricao": "numérico", "valor": "1" }
+  ]
+}
