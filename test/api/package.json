@@ -1,0 +1,27 @@
+{
+  "name": "avaliacao-testes-api",
+  "version": "1.0.0",
+  "description": "Suite de testes de API (black-box) do Software de Processo Avaliativo",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "cross-env TEST_ENV=dev mocha",
+    "test:dev": "cross-env TEST_ENV=dev mocha",
+    "test:rapido": "cross-env TEST_ENV=dev mocha --grep \"@lento\" --invert",
+    "test:hml": "cross-env TEST_ENV=hml mocha --grep \"@db|@tempo|@destrutivo\" --invert",
+    "test:prod": "cross-env TEST_ENV=prod mocha --grep \"@smoke\"",
+    "test:us": "cross-env TEST_ENV=dev mocha --grep",
+    "test:report": "cross-env TEST_ENV=dev mocha --reporter mochawesome --reporter-option reportDir=reports,reportFilename=relatorio,charts=true,code=false,overwrite=true",
+    "diagnostico": "cross-env TEST_ENV=dev node ambiente/diagnostico.js"
+  },
+  "devDependencies": {
+    "chai": "^4.4.1",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "jsonwebtoken": "^9.0.3",
+    "mocha": "^10.7.3",
+    "mochawesome": "^7.1.3",
+    "pg": "^8.13.1",
+    "supertest": "^7.0.0"
+  }
+}

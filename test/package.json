@@ -1,0 +1,18 @@
+{
+  "name": "avaliacao-testes",
+  "version": "1.0.0",
+  "description": "Atalhos para as suites de teste. NAO e um workspace: nao declara dependencias e nao instala nada. Cada suite (api, e2e, perf) continua sendo um projeto autonomo, instalavel e executavel por conta propria — os scripts abaixo apenas delegam para elas.",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node executar.js api test",
+    "test:api": "node executar.js api test",
+    "test:api:rapido": "node executar.js api test:rapido",
+    "test:api:hml": "node executar.js api test:hml",
+    "test:api:prod": "node executar.js api test:prod",
+    "test:api:report": "node executar.js api test:report",
+    "test:e2e": "node executar.js e2e test",
+    "diagnostico": "node executar.js api diagnostico",
+    "cobertura": "node executar.js rastreabilidade cobertura"
+  }
+}
